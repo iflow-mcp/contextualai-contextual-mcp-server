@@ -23,6 +23,9 @@ def query(prompt: str) -> str:
     )
     return query_result.message.content
 
-if __name__ == "__main__":
+def main():
     # Initialize and run the server
     mcp.run(transport='stdio')
+
+if __name__ == "__main__":
+    main()

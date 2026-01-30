@@ -1,7 +1,7 @@
 [project]
-name = "contextual-mcp-server"
+name = "iflow-mcp_contextualai_contextual-mcp-server"
 version = "0.1.0"
-description = "Add your description here"
+description = "A Model Context Protocol (MCP) server that provides RAG capabilities using Contextual AI"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
@@ -12,3 +12,8 @@ dependencies = [
     "uv",
     "tiktoken"
 ]
+
+[project.scripts]
+iflow-mcp-contextualai-contextual-single-agent = "single_agent.server:main"
+iflow-mcp-contextualai-contextual-multi-agent = "multi_agent.server:main"
+iflow-mcp-contextualai-contextual-document-agent = "document_agent.server:main"

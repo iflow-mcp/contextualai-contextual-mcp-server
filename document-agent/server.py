@@ -59,7 +59,7 @@ def initialize_document_agent(job_id: str) -> str:
     n_doc_tokens = count_tokens_fast(document_navigator.read_document())
     n_hierarchy_tokens = count_tokens_fast(document_navigator.read_hierarchy()[0])
     stats = f"""
-        - document has {n_doc_tokens} tokens, {n_pages} pages 
+        - document has {n_doc_tokens} tokens, {n_pages} pages
         - hierarchy has {n_hierarchy_tokens} tokens
     """
     return f"{message}\n{stats}"
@@ -104,6 +104,9 @@ def read_pages(rationale: str, start_index: int, end_index: int) -> str:
 #     return document_navigator.read_heading_contents(heading_block_id)
 
 
-if __name__ == "__main__":
+def main():
     # Initialize and run the server
     mcp.run(transport="stdio")
+
+if __name__ == "__main__":
+    main()
